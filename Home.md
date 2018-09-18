@@ -6,9 +6,9 @@ Importamos o projeto para o GitHub, mas a maquina não tinha Maven então não c
     `3  ls`
     `4  mvn`
     `5  export`
-    `6  export PATH="C:\Users\16200797\Downloads\apache-maven-3.5.4-bin":${PATH}`
+    `6  export PATH="C:\Users\16200801\Downloads\apache-maven-3.5.4-bin":${PATH}`
     `7  mvn sonar:sonar   -Dsonar.host.url=http://localhost:9000   -Dsonar.login=51e1d2aacc532e6a9ccb41f7bd8f07e95598faa5`
-    `8  export PATH="/c/Users/16200797/Downloads/apache-maven-3.5.4-bin/apache-maven-3.5.4/bin":${PATH}`
+    `8  export PATH="/c/Users/16200801/Downloads/apache-maven-3.5.4-bin/apache-maven-3.5.4/bin":${PATH}`
     `9  mvn sonar:sonar   -Dsonar.host.url=http://localhost:9000   -Dsonar.login=51e1d2aacc532e6a9ccb41f7bd8f07e95598faa5`
    `10  ls`
    `11  mvn test`
