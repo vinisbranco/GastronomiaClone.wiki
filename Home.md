@@ -37,3 +37,33 @@ Configuração do Projeto (no Eclipse)<br/>
 5. Botão direito no projeto -> Maven build
 
 Pronto! Agora, dentro da pasta target/ haverá um .war, que deverá ser deployado em um servidor HTTP como o Tomcat.
+
+---------------------------------------------------------------------
+
+Configuração do Tomcat
+
+1. https://tomcat.apache.org/download-90.cgi -> Binary Distributions -> Core
+2. Colocar .war na pasta webapps/ do Tomcat (descompactado)
+3. Setar JAVA_HOME para a JRE com o comando: set JAVA_HOME=<caminho_da_jre>
+(no caso: set JAVA_HOME=C:\Program Files\Java\jre1.8.0_151)
+4. Configurar usuário e senha no arquivo conf/tomcat-users.xml do Tomcat (pasta conf/ e arquivo tomcat-users.xml):
+
+Adicionar:
+  <user username="admin" password="password" roles="manager-gui,admin-gui"/>
+
+  embaixo de:
+  <tomcat-users xmlns="http://tomcat.apache.org/xml"
+              xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+              xsi:schemaLocation="http://tomcat.apache.org/xml tomcat-users.xsd"
+              version="1.0">
+              
+  resultando em:
+  <tomcat-users xmlns="http://tomcat.apache.org/xml"
+              xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+              xsi:schemaLocation="http://tomcat.apache.org/xml tomcat-users.xsd"
+              version="1.0">
+  <user username="admin" password="password" roles="manager-gui,admin-gui"/>
+
+5. Ir para a pasta bin/ do Tomcat via cmd e rodar o servidor com o comando: startup
+
+Pronto! Agora é só acessar o servidor pelo browser na rota localhost:8080/, clicar em Manager App, informar o usuário "admin" e a senha "password", e clicar no app com o nome do .war, na seção Applications.
