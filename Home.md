@@ -26,3 +26,14 @@ Importamos o projeto para o GitHub, mas a maquina não tinha Maven então não c
    `23  history` <br/>
 51e1d2aacc532e6a9ccb41f7bd8f07e95598faa5
 
+---------------------------------------------------------------------
+
+Configuração do Projeto (no Eclipse)<br/>
+
+1. Pull from git
+2. Botão direito no projeto -> Configure -> Convert to Maven Project
+3. Botão direito no projeto -> Maven -> Download Sources
+4. Window -> Preferences -> Java -> Installed JREs -> Search: Selecionar JDK e aplicar (Apply)
+5. Botão direito no projeto -> Maven build
+
+Pronto! Agora, dentro da pasta target/ haverá um .war, que deverá ser deployado em um servidor HTTP como o Tomcat.
