@@ -49,20 +49,20 @@ Configuração do Tomcat
 4. Configurar usuário e senha no arquivo conf/tomcat-users.xml do Tomcat (pasta conf/ e arquivo tomcat-users.xml):
 
 Adicionar:
-  <user username="admin" password="password" roles="manager-gui,admin-gui"/>
+ ` <user username="admin" password="password" roles="manager-gui,admin-gui"/>`
 
   embaixo de:
-  <tomcat-users xmlns="http://tomcat.apache.org/xml"
-              xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
-              xsi:schemaLocation="http://tomcat.apache.org/xml tomcat-users.xsd"
-              version="1.0">
+  `<tomcat-users xmlns="http://tomcat.apache.org/xml"`
+              `xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"`
+              `xsi:schemaLocation="http://tomcat.apache.org/xml tomcat-users.xsd"`
+              `version="1.0">`
               
   resultando em:
-  <tomcat-users xmlns="http://tomcat.apache.org/xml"
-              xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
-              xsi:schemaLocation="http://tomcat.apache.org/xml tomcat-users.xsd"
-              version="1.0">
-  <user username="admin" password="password" roles="manager-gui,admin-gui"/>
+ ` <tomcat-users xmlns="http://tomcat.apache.org/xml"`
+              `xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"`
+              `xsi:schemaLocation="http://tomcat.apache.org/xml tomcat-users.xsd"`
+              `version="1.0">`
+  `<user username="admin" password="password" roles="manager-gui,admin-gui"/>`
 
 5. Ir para a pasta bin/ do Tomcat via cmd e rodar o servidor com o comando: startup
 
