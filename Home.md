@@ -34,7 +34,7 @@ Configuração do Projeto (no Eclipse)<br/>
 2. Botão direito no projeto -> Configure -> Convert to Maven Project
 3. Botão direito no projeto -> Maven -> Download Sources
 4. Window -> Preferences -> Java -> Installed JREs -> Search: Selecionar JDK e aplicar (Apply)
-5. Botão direito no projeto -> Maven build
+5. Botão direito no projeto -> Run As -> Maven build -> Goals: clean package
 
 Pronto! Agora, dentro da pasta target/ haverá um .war, que deverá ser deployado em um servidor HTTP como o Tomcat.
 
