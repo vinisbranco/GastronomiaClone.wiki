@@ -76,4 +76,4 @@ Pronto! Agora é só acessar o servidor pelo browser na rota localhost:8080/, cl
 
 Comando para configurar a senha do usuário root do mysql de acordo com o esperado pela aplicação:
 
-  `mysqladmin -u root password 'senha'
+  `mysqladmin -u root password 'senha'`
