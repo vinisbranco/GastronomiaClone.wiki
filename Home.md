@@ -71,3 +71,9 @@ Adicionar:
 5. Ir para a pasta bin/ do Tomcat via cmd e rodar o servidor com o comando: startup
 
 Pronto! Agora é só acessar o servidor pelo browser na rota localhost:8080/, clicar em Manager App, informar o usuário "admin" e a senha "password", e clicar no app com o nome do .war, na seção Applications.
+
+---------------------------------------------------------------------
+
+Comando para configurar a senha do usuário root do mysql de acordo com o esperado pela aplicação:
+
+  `mysqladmin -u root password 'senha'
